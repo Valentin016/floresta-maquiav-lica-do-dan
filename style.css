@@ -1,0 +1,72 @@
+body {
+    background-color: #1D4221; /* Fundo verde escuro para a floresta */
+    color: white;
+    font-family: "Bai Jamjuree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura total da tela */
+    margin: 0;
+    background-image: url('img/floresta-textura.png'); /* Imagem de fundo com textura de floresta (se tiver uma imagem de fundo, adicione-a aqui) */
+    background-size: cover;
+    background-position: center;
+}
+
+button {
+    background-color: #64A712; /* Verde natural */
+    color: white;
+    font-family: "Bai Jamjuree", sans-serif;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #537B10; /* Um tom mais escuro de verde para o efeito hover */
+    transform: scale(1.05); /* Leve aumento ao passar o mouse */
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+    animation: fadeIn 1s ease-out; /* Efeito de transição suave para a próxima seção */
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semitransparente para dar um efeito de profundidade */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+img {
+    max-width: 90%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Sombras suaves nas imagens para dar profundidade */
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05); /* Leve aumento nas imagens ao passar o mouse */
+}
+
+/* Efeito de fade-in nas transições de texto */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
